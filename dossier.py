@@ -1,0 +1,21 @@
+codename=input("Agent's Codename: ")
+realname=input("Agent's Real Name: ")
+gadget=input("Assigned Gadget: ")
+location=input("Mission Location: ")
+number=int(input("Operation Number: "))
+print(f"{'*'*40}")
+print("       TOP SECRET - AGENT DOSSIER")
+print(f"{'*'*40}")
+print(f"\nCodename: [{codename}]")
+print(f"Real Name: [{realname}]")
+print(f"Gatget: [{gadget}]")
+print(f"\n{'-'*40}")
+print("MISSION DETAILS:")
+print(f"Operation ID:   OP-[{number}]-[{codename}]")
+print(f"Location        [{location}]")
+print(f"{'-'*40}")
+print(f"       *** FOR YOUR EYES ONLY ***")
+print(f"{'*'*40}")
+
+
+
